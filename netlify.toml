@@ -1,5 +1,5 @@
 [build]
-  command = "cd isaantech && npm run build"
+  command = "cd isaantech && npm ci && npm run build"
   publish = "isaantech/dist"
 
 [functions]
