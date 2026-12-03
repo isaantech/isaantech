@@ -1,0 +1,168 @@
+﻿.ai-studio{display:grid;gap:22px}
+.ai-studio-intro{background:linear-gradient(135deg,#eff6ff,#fff);border:1px solid #dbeafe;border-radius:16px;padding:24px}
+.ai-studio-intro h2{margin:0 0 8px;color:#102b50;font-size:24px}
+.ai-studio-intro p{margin:0;color:#64748b;line-height:1.7}
+.ai-studio-panel{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:22px}
+.ai-studio-panel h3{margin:0 0 18px;color:#17365d}
+.ai-studio-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ai-studio-fields label{display:grid;gap:7px;color:#334155;font-size:14px;font-weight:600}
+.ai-studio-fields .ai-full{grid-column:1/-1}
+.ai-studio-fields input,.ai-studio-fields select,.ai-studio-fields textarea{width:100%;box-sizing:border-box;border:1px solid #cbd5e1;border-radius:9px;padding:12px;font:inherit;color:#172b45;background:#fff}
+.ai-studio-fields textarea{min-height:105px;resize:vertical}
+.ai-studio-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.ai-studio-generate{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:9px;padding:12px 20px;background:#1769d2;color:#fff;font-weight:700;cursor:pointer}
+.ai-studio-generate:disabled{opacity:.55;cursor:not-allowed}
+.ai-studio-result{margin-top:20px;border:1px solid #dbeafe;background:#f8fbff;border-radius:12px;padding:20px}
+.ai-studio-result h3{margin:0 0 12px}
+.ai-studio-result-content{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75;color:#334155}
+.ai-studio-error{padding:12px;border-radius:9px;background:#fff1f2;color:#be123c;margin-top:14px}
+.ai-studio-hint{font-size:13px;color:#64748b;margin-top:10px}
+
+/* ISAANTECH AI-generated article formatting */
+.ai-studio-result-content {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  color: #334155;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.ai-studio-result-content h1,
+.ai-studio-result-content h2,
+.ai-studio-result-content h3,
+.ai-studio-result-content h4 {
+  color: #102b50;
+  font-weight: 750;
+  line-height: 1.35;
+  margin: 28px 0 12px;
+}
+
+.ai-studio-result-content h1 {
+  font-size: 28px;
+}
+
+.ai-studio-result-content h2 {
+  font-size: 23px;
+  border-bottom: 1px solid #dbeafe;
+  padding-bottom: 9px;
+}
+
+.ai-studio-result-content h3 {
+  font-size: 19px;
+}
+
+.ai-studio-result-content h4 {
+  font-size: 17px;
+}
+
+.ai-studio-result-content p {
+  margin: 0 0 17px;
+}
+
+.ai-studio-result-content ul,
+.ai-studio-result-content ol {
+  margin: 12px 0 20px;
+  padding-left: 27px;
+}
+
+.ai-studio-result-content li {
+  margin-bottom: 8px;
+  padding-left: 4px;
+}
+
+.ai-studio-result-content strong {
+  color: #17365d;
+  font-weight: 750;
+}
+
+.ai-studio-result-content blockquote {
+  margin: 20px 0;
+  padding: 14px 20px;
+  border-left: 4px solid #1769d2;
+  background: #eff6ff;
+  color: #475569;
+  border-radius: 0 8px 8px 0;
+}
+
+.ai-studio-result-content a {
+  color: #1769d2;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+.ai-studio-result-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  display: block;
+  overflow-x: auto;
+}
+
+.ai-studio-result-content th,
+.ai-studio-result-content td {
+  border: 1px solid #dbe3ee;
+  padding: 11px 13px;
+  text-align: left;
+}
+
+.ai-studio-result-content th {
+  background: #eff6ff;
+  color: #17365d;
+  font-weight: 700;
+}
+
+.ai-studio-result-content tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.ai-studio-result-content pre {
+  background: #102b50;
+  color: #f8fafc;
+  padding: 17px;
+  border-radius: 10px;
+  overflow-x: auto;
+  margin: 18px 0;
+}
+
+.ai-studio-result-content code {
+  font-family: Consolas, Monaco, monospace;
+  font-size: 0.9em;
+}
+
+.ai-studio-result-content :not(pre) > code {
+  background: #eaf1fa;
+  color: #17365d;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
+.ai-studio-result-content hr {
+  border: 0;
+  border-top: 1px solid #dbe3ee;
+  margin: 25px 0;
+}
+
+.ai-studio-result-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+@media (max-width: 650px) {
+  .ai-studio-result-content {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .ai-studio-result-content h1 {
+    font-size: 24px;
+  }
+
+  .ai-studio-result-content h2 {
+    font-size: 21px;
+  }
+
+  .ai-studio-result-content h3 {
+    font-size: 18px;
+  }
+}
